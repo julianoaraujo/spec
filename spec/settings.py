@@ -13,7 +13,7 @@ SECRET_KEY = 'ei1_h0#wp2l6zo3z&3(-mgqvj%v3t8*77bj9xxd4+k*p&14-(k'
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['especialista.games', 'www.especialista.games',]
+ALLOWED_HOSTS = ['especialista.games', 'www.especialista.games', 'localhost']
 
 
 # Application definition
